@@ -1,0 +1,9 @@
+Hello, I'm Kumaraswamy
+Hope you are doing well
+Welcome to the courseThis line is appended to the file.
+Yet another line appended.
+Line 1
+Line 2
+Line 3
+From source file: Hello, I'm Kumaraswamy
+From source file: Hope you are doing well
